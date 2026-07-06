@@ -1,0 +1,26 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Bytecode de Python
+__pycache__/
+*.py[cod]
+
+# Datos descargados y generados (reproducibles con los scripts).
+# Excepcion: se versiona una muestra pequena del CSV como evidencia
+# de que el pipeline funciona (ver data/processed/sample_features.csv).
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/processed/sample_features.csv
+
+# IDEs
+.vscode/
+.idea/
+
+# Distribución / empaquetado
+build/
+dist/
+*.egg-info/
